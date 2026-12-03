@@ -1,6 +1,6 @@
 import os
 
-LABEL = "WARNING: Says yes to every invitation, then secretly prays someone else cancels first."
+LABEL = "WARNING: Says yes to every invitation, then secretly prays someone else bails first."
 
 
 def main():
